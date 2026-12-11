@@ -1,0 +1,7 @@
+Hi, my name is Marisia Bonnema.
+I am currently learning how to use Git for version control
+and GitHub for hosting and sharing my projects. 
+As I continue my journey in software development,
+I hope to learn how to build functional, user-friendly applications from the ground up,
+troubleshoot code effectively, and collaborate on real-world projects
+using industry-standard developer workflows.
