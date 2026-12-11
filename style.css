@@ -1,8 +1,9 @@
+css
 h1 {
-    border: 4px solid #0056b3;              /* Inner border (Blue) */
-    outline: 4px solid #28a745;             /* Middle border (Green) */
-    outline-offset: 0px;                    /* Keeps middle border flush with inner border */
-    box-shadow: 0 0 0 8px #ff6b6b;          /* Outer border (Coral Red) - double the thickness to peek out 4px */
+    border: 4px solid #b22234;              /* Inner border (Red) */
+    outline: 4px solid #ffffff;             /* Middle border (White) */
+    outline-offset: 0px;                    /* Keeps the white ring flush against the red ring */
+    box-shadow: 0 0 0 8px #3c3b6e;          /* Outer border (Blue) - 4px white + 4px blue = 8px */
     padding: 12px;
-    margin: 15px;                           /* Prevents outer shadow from getting cut off */
+    margin: 15px;                           /* Gives room so the outer blue ring isn't cut off */
 }
